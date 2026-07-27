@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+teaching-2026/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+pgadmin/pgpass
+pgadmin/*.db
+pgadmin/*.db-*
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs and runtime output
+*.log
+logs/
+
+# Local assignment notes
+lab6_answers.md
+
+# Database and migration scratch files
+*.sqlite
+*.sqlite3
+*.dump
+
+# Docker local data
+postgres_data/
+pgadmin_data/
